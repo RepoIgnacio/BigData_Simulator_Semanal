@@ -1,0 +1,63 @@
+{
+ "plataforma": "semanal",
+ "version": 1,
+ "kdf": {
+  "algoritmo": "scrypt",
+  "N": 16384,
+  "r": 8,
+  "p": 1,
+  "largo": 32
+ },
+ "codigos": [
+  {
+   "id": "S01",
+   "sal": "30ee64a92ab3c710b1c5398b5317bdd1",
+   "hash": "03736e32ecab1ff35199cc8d80ddede3472d799ed1865b9eef7649d02169f326"
+  },
+  {
+   "id": "S02",
+   "sal": "58787ee4c75fd12d20530d80269a51ab",
+   "hash": "fe700f0e4412f176378c16ab5edb63a8953d76cd90e62cdc093d444050f96d2e"
+  },
+  {
+   "id": "S03",
+   "sal": "4a618e7a00af80b12a17ff6f3dca0ea8",
+   "hash": "6936a38a1a1f017a4128149c13110c2b3a55d30c544f2482b93953066e190fc9"
+  },
+  {
+   "id": "S04",
+   "sal": "6d3aee31c817fd9c6faa8fd81423de15",
+   "hash": "50c95a90f4ca2f758e35fceed06edb55891d3c3e4de1c5e44e8465e5561bba8c"
+  },
+  {
+   "id": "S05",
+   "sal": "f5fbc488b28a8c77495c5f6196e12c92",
+   "hash": "ebd3329453dbcd6adc7c5f0e54e9c31f3389b7d490d44b3b298c7c4b2039cc88"
+  },
+  {
+   "id": "S06",
+   "sal": "de9c0adcd3c46034d9c9e4437aa5cb11",
+   "hash": "07eb5c953d4969d8b93f9695adae14f37339c6a4336ad03c21304df2f5521cc0"
+  },
+  {
+   "id": "S07",
+   "sal": "8ba60a6a80d6a5ea0743a6f11929ce0d",
+   "hash": "42aa35dfaffc9cb468572125292c5ec0a78e1bdb1759b45117c22edd44eabe07"
+  },
+  {
+   "id": "S08",
+   "sal": "486daf1d4b09255fdc99efca4bb285f3",
+   "hash": "a9c7fe174a7eb548578cc96fa556dd2034d10b16474e19c53f0bf070b983cfd5"
+  },
+  {
+   "id": "S09",
+   "sal": "f2df9966ba50444fe19173450aed293d",
+   "hash": "9f4dedc4fa3f5600809d3bbbd2ea9f1c416f5dcc060915de679eb2c996dbedac"
+  },
+  {
+   "id": "S10",
+   "sal": "2326c624a1b8dda602c2cb4dd52322b3",
+   "hash": "12163f00ac400dbe08e9943b39e50511b34cad1d993deec71b29c1338e1827d9"
+  }
+ ]
+}
